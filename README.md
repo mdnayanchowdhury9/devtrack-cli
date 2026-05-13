@@ -22,7 +22,13 @@ npm install
 # Link globally so you can run `devtrack` from anywhere
 npm link
 ```
+# Prerequisites
 
+- Node.js >= 16
+- A C++ compiler for better-sqlite3 native bindings:
+- macOS: ``xcode-select --install``
+- Ubuntu/Debian: ``sudo apt install build-essential``
+- Windows: run ``npm install -g windows-build-tools`` in an admin shell
 ## Run It
 
 ```bash
