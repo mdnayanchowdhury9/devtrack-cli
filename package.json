@@ -1,0 +1,30 @@
+{
+  "name": "devtrack-cli",
+  "version": "1.0.0",
+  "description": "Command-line tool for tracking development time across projects with rich reports.",
+  "main": "src/index.js",
+  "bin": {
+    "devtrack": "./bin/devtrack.js"
+  },
+  "scripts": {
+    "start": "node bin/devtrack.js"
+  },
+  "keywords": [
+    "cli",
+    "time-tracking",
+    "developer-tools",
+    "productivity",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "date-fns": "^3.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
